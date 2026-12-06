@@ -6,13 +6,12 @@ Moved my documented Bench & Bolt contribution to the beginning of its case study
 
 ## Checked
 
-Verified in the updated source that the portfolio handoff section links to both case studies, the résumé and professional profiles, the repository, and this check record. The group's contribution paragraph comes immediately after the case study heading and links to the team plan. The published Revision 4 navigation and real classmate retry are pending.
+Verified in the updated source that the portfolio handoff section links to both case studies, the résumé and professional profiles, the repository, and this check record. The group's contribution paragraph comes immediately after the case study heading and links to the team plan. The initial Improve and Hand Off section is live. The link label follow-up and classmate retry are pending publication and verification.
 
 ## Real classmate task
 
 Ask a classmate to start on the portfolio homepage, find Bench & Bolt, explain what I personally did, open the plan that supports it, and find my résumé. Watch before coaching and then switch roles. After making a change based on their observation, give them the same task from the homepage.
 
-- Reviewer, date, and GitHub issue: pending.
-- What happened on the first try: pending.
-- Decision and commit linked to the observation: pending.
+- Walkthrough and first-try comment: [GitHub issue #3](https://github.com/mp2395/is218-portfolio/issues/3).
+- Follow-up change: Rename the contribution link to “See my role in the team plan” to explain what it opens. The commit link can be added to the issue after publishing.
 - Result when the same reviewer repeated the task: pending.
