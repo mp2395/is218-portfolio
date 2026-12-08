@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Python CLI Calculator · Megha Patel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout-a">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header>
+  <a class="name" href="index.html">Megha Patel</a>
+  <nav aria-label="Projects">
+    <a href="index.html">Home</a>
+    <a href="portfolio-final.html">Portfolio</a>
+    <a href="creative-project-final.html">Study Session Tracker</a>
+    <a href="group-customer-studio-final.html">Bench &amp; Bolt</a>
+  </nav>
+</header>
+<main id="main">
+<h1>Python CLI Calculator</h1>
+<p>I built a terminal calculator that adds, subtracts, multiplies, and divides. The <code>history</code> command shows successful calculations from the current session.</p>
+<section>
+<h2>Design decision</h2>
+<p>I used a dictionary to map each command to its arithmetic function. The calculation object calls the function it receives, so I can add an operation without changing how calculations run. A result is added to history only after the calculation succeeds.</p>
+</section>
+<section>
+<h2>Division-by-zero check</h2>
+<p>The calculator showed an error for division by zero, accepted the next command, and kept only the successful results in history. The automated suite passed 31 tests with 100% line coverage.</p>
+<pre tabindex="0"><code>calculator&gt; add 5 3
+8.0
+calculator&gt; divide 5 0
+Cannot divide by zero
+calculator&gt; subtract 10 4
+6.0
+calculator&gt; history
+add 5.0 3.0 = 8.0
+subtract 10.0 4.0 = 6.0
+calculator&gt; exit
+Goodbye!</code></pre>
+<p><a href="https://github.com/mp2395/is218-calculator-patterns/tree/main/calculator">Source code</a> · <a href="https://github.com/mp2395/is218-calculator-patterns/blob/main/STUDENT_README.md">Run it locally</a> · <a href="https://github.com/mp2395/is218-calculator-patterns/blob/main/tests/test_cli.py">CLI tests</a></p>
+</section>
+</main>
+<footer>Megha Patel · NJIT Business Information Systems</footer>
+</div>
+</body>
+</html>
