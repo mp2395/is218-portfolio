@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Session Tracker · Megha Patel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="layout-a">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header><a class="name" href="index.html">Megha Patel</a><nav aria-label="Projects"><a href="index.html">Home</a>
+<a href="portfolio-final.html">Portfolio</a>
+<a href="creative-project-final.html">Study Session Tracker</a>
+<a href="group-customer-studio-final.html">Bench &amp; Bolt</a>
+<a href="calculator.html">Calculator</a></nav></header>
+<main id="main">
+<h1>Study Session Tracker</h1>
+
+<p>I chose to build a tracker where a student can record a completed study session and find it again after signing in. Flask handles the forms and sign-in. SQLite stores each record with the account that created it.</p>
+<section>
+<h2>Design decision</h2>
+<p>I kept the save, list, and detail queries in a small repository class. The list and detail queries filter by the signed-in account. In the pattern comparison, a shorter function gave the same owner-filtered results, and I kept the class to keep the related operations together.</p>
+</section>
+<section>
+<h2>What changed and what I checked</h2>
+<p>The Review 4 draft adds the record number beside each subject in My sessions so students can distinguish entries with the same subject. The local suite passed 41 checks, including matching the saved record number after signing out, restarting, and signing back in. The final reviewer issue and retry result are pending.</p>
+</section>
+<section>
+<h2>Live demo</h2>
+<p>Start the app locally, sign in with a test account, save a 25-minute IS218 session, and note its record number. Sign out, sign back in, and open the matching record from My sessions.</p>
+<p><a href="https://github.com/mp2395/is218-creative-project#start-on-a-mac">Run the tracker</a> · <a href="https://github.com/mp2395/is218-creative-project">Source code</a> · <a href="https://github.com/mp2395/is218-creative-project/blob/main/tests/test_tracker.py">Automated tests</a> · <a href="https://github.com/mp2395/is218-creative-project/issues">Peer review issues</a></p>
+</section>
+
+</main>
+<footer>Megha Patel · NJIT Business Information Systems</footer>
+</div>
+</body>
+</html>
